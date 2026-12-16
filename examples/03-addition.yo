@@ -1,0 +1,5 @@
+                            | # Lesson 3: add two register values.
+0x000: 30f00900000000000000 | irmovq $9, %rax
+0x00a: 30f30500000000000000 | irmovq $5, %rbx
+0x014: 6030                 | addq %rbx, %rax
+0x016: 00                   | halt

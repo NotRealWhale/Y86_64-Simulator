@@ -1,0 +1,10 @@
+                            | # Signed comparison with overflow: MAX_INT64 is greater than -1.
+0x000: 30f3ffffffffffffff7f | irmovq $0x7fffffffffffffff, %rbx
+0x00a: 30f0ffffffffffffffff | irmovq $-1, %rax
+0x014: 30f16300000000000000 | irmovq $99, %rcx
+0x01e: 6103                 | subq %rax, %rbx
+0x020: 2201                 | cmovl %rax, %rcx
+0x022: 724000000000000000   | jl bad
+0x02b: 00                   | halt
+0x040: 30f10200000000000000 | bad: irmovq $2, %rcx
+0x04a: 00                   | halt

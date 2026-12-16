@@ -1,0 +1,7 @@
+                            | # Lesson 10: conditionally copy data; PC stays sequential.
+0x000: 30f00500000000000000 | irmovq $5, %rax
+0x00a: 30f36300000000000000 | irmovq $99, %rbx
+0x014: 6311                 | xorq %rcx, %rcx
+0x016: 2403                 | cmovne %rax, %rbx
+0x018: 2303                 | cmove %rax, %rbx
+0x01a: 00                   | halt

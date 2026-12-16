@@ -1,0 +1,5 @@
+                            | # Lesson 2: copy a value, then change the source.
+0x000: 30f00500000000000000 | irmovq $5, %rax
+0x00a: 2003                 | rrmovq %rax, %rbx
+0x00c: 30f00900000000000000 | irmovq $9, %rax
+0x016: 00                   | halt

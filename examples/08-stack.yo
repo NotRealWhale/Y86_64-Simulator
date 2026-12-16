@@ -1,0 +1,9 @@
+                            | # Lesson 8: last in, first out.
+0x000: 30f40002000000000000 | irmovq $512, %rsp
+0x00a: 30f00a00000000000000 | irmovq $10, %rax
+0x014: 30f31400000000000000 | irmovq $20, %rbx
+0x01e: a00f                 | pushq %rax
+0x020: a03f                 | pushq %rbx
+0x022: b01f                 | popq %rcx
+0x024: b02f                 | popq %rdx
+0x026: 00                   | halt

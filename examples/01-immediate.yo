@@ -1,0 +1,4 @@
+                            | # Lesson 1: put 5 in rax, put 8 in rbx, then halt.
+0x000: 30f00500000000000000 | irmovq $5, %rax
+0x00a: 30f30800000000000000 | irmovq $8, %rbx
+0x014: 00                   | halt

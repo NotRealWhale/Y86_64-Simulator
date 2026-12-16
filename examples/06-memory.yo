@@ -1,0 +1,7 @@
+                            | # Lesson 6: store a value, then load it back.
+0x000: 30f00001000000000000 | irmovq $256, %rax
+0x00a: 30f32a00000000000000 | irmovq $42, %rbx
+0x014: 40300800000000000000 | rmmovq %rbx, 8(%rax)
+0x01e: 30f30700000000000000 | irmovq $7, %rbx
+0x028: 50100800000000000000 | mrmovq 8(%rax), %rcx
+0x032: 00                   | halt

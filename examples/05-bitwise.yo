@@ -1,0 +1,8 @@
+                            | # Lesson 5: AND, XOR, and clearing a register.
+0x000: 30f00c00000000000000 | irmovq $12, %rax
+0x00a: 30f30a00000000000000 | irmovq $10, %rbx
+0x014: 2031                 | rrmovq %rbx, %rcx
+0x016: 6203                 | andq %rax, %rbx
+0x018: 6301                 | xorq %rax, %rcx
+0x01a: 6300                 | xorq %rax, %rax
+0x01c: 00                   | halt

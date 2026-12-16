@@ -1,0 +1,8 @@
+                            | # Lesson 9: call a function and return to the caller.
+0x000: 30f40002000000000000 | irmovq $512, %rsp
+0x00a: 30f00500000000000000 | irmovq $5, %rax
+0x014: 801e00000000000000   | call add_seven
+0x01d: 00                   | halt
+0x01e: 30f30700000000000000 | add_seven: irmovq $7, %rbx
+0x028: 6030                 | addq %rbx, %rax
+0x02a: 90                   | ret
